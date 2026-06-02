@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TecnoFox | Tecnología de Vanguardia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#93000a",
+                        "on-primary": "#3c0091",
+                        "secondary": "#adc6ff",
+                        "tertiary-fixed": "#ffdbca",
+                        "surface-variant": "#2d3449",
+                        "secondary-container": "#0566d9",
+                        "on-primary-fixed-variant": "#5516be",
+                        "on-primary-fixed": "#23005c",
+                        "text-muted": "#94A3B8",
+                        "surface-container-low": "#131b2e",
+                        "tertiary-fixed-dim": "#ffb690",
+                        "primary": "#d0bcff",
+                        "secondary-fixed": "#d8e2ff",
+                        "on-tertiary": "#552100",
+                        "on-error-container": "#ffdad6",
+                        "tertiary": "#ffb690",
+                        "error": "#ffb4ab",
+                        "primary-fixed": "#e9ddff",
+                        "primary-fixed-dim": "#d0bcff",
+                        "on-error": "#690005",
+                        "surface-container-high": "#222a3d",
+                        "on-secondary": "#002e6a",
+                        "neon-glow": "rgba(139, 92, 246, 0.3)",
+                        "inverse-on-surface": "#283044",
+                        "inverse-surface": "#dae2fd",
+                        "surface-bright": "#31394d",
+                        "surface-container-lowest": "#060e20",
+                        "surface-tint": "#d0bcff",
+                        "on-background": "#dae2fd",
+                        "on-tertiary-fixed-variant": "#783200",
+                        "surface-container-highest": "#2d3449",
+                        "surface": "#1E293B",
+                        "on-surface-variant": "#cbc3d7",
+                        "outline-variant": "#494454",
+                        "on-primary-container": "#340080",
+                        "on-tertiary-fixed": "#341100",
+                        "tertiary-container": "#ec6a06",
+                        "on-secondary-fixed-variant": "#004395",
+                        "on-secondary-fixed": "#001a42",
+                        "on-surface": "#dae2fd",
+                        "outline": "#958ea0",
+                        "text-main": "#F8FAFC",
+                        "on-tertiary-container": "#4a1c00",
+                        "inverse-primary": "#6d3bd7",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "surface-container": "#171f33",
+                        "on-secondary-container": "#e6ecff",
+                        "background": "#0b1326",
+                        "surface-dim": "#0b1326",
+                        "primary-container": "#a078ff",
+                        "fox-orange": "#F97316"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "touch-target-min": "48px",
+                        "margin-desktop": "2rem",
+                        "max-width": "1280px",
+                        "margin-mobile": "1rem",
+                        "gutter": "1rem"
+                    },
+                    "fontFamily": {
+                        "h1": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "hero-lg": ["Inter"],
+                        "h2-mobile": ["Inter"],
+                        "hero-mobile": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h2": ["Inter"],
+                        "h1-mobile": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h1": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "hero-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "h2-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "hero-mobile": ["32px", {"lineHeight": "1.1", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h2": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "h1-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #0b1326;
+            color: #F8FAFC;
+            scroll-behavior: smooth;
+        }
+        .glass-nav {
+            background: rgba(30, 41, 59, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .neon-border {
+            box-shadow: 0 0 10px rgba(139, 92, 246, 0.2);
+        }
+        .orange-glow:hover {
+            box-shadow: 0 0 20px rgba(249, 115, 22, 0.4);
+        }
+        .brand-logo-grayscale {
+            filter: grayscale(100%);
+            opacity: 0.6;
+            transition: all 0.3s ease;
+        }
+        .brand-logo-grayscale:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+            transform: scale(1.1);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #8B5CF6;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="font-body-lg text-body-lg selection:bg-fox-orange selection:text-white">
+<!-- Navbar -->
+<nav class="glass-nav fixed top-0 w-full z-50 border-b border-outline-variant shadow-md">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop w-full max-w-max-width mx-auto h-touch-target-min md:h-20">
+<a class="flex items-center gap-2 group" href="#">
+<img alt="TecnoFox Logo" class="h-10 w-10 md:h-12 md:w-12 transition-transform duration-300 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/AP1WRLtIUAy7clnerQCkZ1NXkGMNTnPz9XclrusiIR2H-8QtMpqnWWAQ__onyZFpezMUvn6Eana3m0EfDYuZZ_ifSJZhFqlDFIWZxmR-a1dBFekbGkCM32SI6oM6pIRVKg6UmhD4fOez3s8sLYBKBqbN2xEwfCQsXmNtyUoyEjZxcT48bjNyx7dnrs8wUtVK-0_QDKsp_R5TDop2Qfpn_AXXP2XR2_D8HgmPVHQv4wwTcBNotihEQme8vG8"/>
+<span class="text-h2 font-h2 font-black text-on-surface tracking-tighter">TecnoFox</span>
+</a>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-secondary border-b-2 border-secondary pb-1 font-body-lg transition-all hover:scale-105" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-colors font-body-lg hover:scale-105" href="#marcas">Marcas</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-colors font-body-lg hover:scale-105" href="#catalogo">Catálogo</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-colors font-body-lg hover:scale-105" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-colors font-body-lg hover:scale-105" href="#contacto">Contactos</a>
+</div>
+<a class="hidden md:flex items-center gap-2 bg-fox-orange text-white px-6 py-2 rounded-sm font-bold orange-glow transition-all duration-300 hover:scale-105" href="https://wa.me/">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                WhatsApp
+            </a>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface p-2" onclick="toggleMenu()">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<!-- Mobile Overlay -->
+<div class="fixed inset-0 bg-background/95 backdrop-blur-xl z-[60] hidden flex-col items-center justify-center gap-8" id="mobile-menu">
+<button class="absolute top-6 right-6 text-on-surface" onclick="toggleMenu()">
+<span class="material-symbols-outlined text-4xl">close</span>
+</button>
+<a class="text-hero-mobile font-hero-mobile text-white" href="#inicio" onclick="toggleMenu()">Inicio</a>
+<a class="text-hero-mobile font-hero-mobile text-white" href="#marcas" onclick="toggleMenu()">Marcas</a>
+<a class="text-hero-mobile font-hero-mobile text-white" href="#catalogo" onclick="toggleMenu()">Catálogo</a>
+<a class="text-hero-mobile font-hero-mobile text-white" href="#nosotros" onclick="toggleMenu()">Nosotros</a>
+<a class="text-hero-mobile font-hero-mobile text-white" href="#contacto" onclick="toggleMenu()">Contacto</a>
+</div>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 md:pt-48 md:pb-40 overflow-hidden" id="inicio">
+<div class="absolute inset-0 z-0 opacity-20">
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/30 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-fox-orange/20 rounded-full blur-[120px]"></div>
+</div>
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop relative z-10 flex flex-col md:flex-row items-center gap-12">
+<div class="md:w-1/2 text-center md:text-left">
+<span class="inline-block px-4 py-1 rounded-full border border-primary/30 text-primary font-label-caps text-label-caps mb-6 bg-primary/10">PREMIUM HARDWARE RETAIL</span>
+<h1 class="font-hero-mobile text-hero-mobile md:font-hero-lg md:text-hero-lg text-white mb-6 leading-tight">
+                    Tecnología de <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-fox-orange">Vanguardia</span> a tu Alcance
+                </h1>
+<p class="text-text-muted mb-10 text-body-lg max-w-lg mx-auto md:mx-0">
+                    Equípate con lo último en PCs, laptops y periféricos de alto rendimiento diseñados para gamers y profesionales exigentes.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+<a class="bg-fox-orange text-white h-touch-target-min px-10 flex items-center justify-center font-bold text-lg rounded-sm orange-glow transition-all hover:scale-105 active:scale-95" href="#catalogo">
+                        Ver Catálogo
+                    </a>
+<a class="border-2 border-primary text-primary h-touch-target-min px-10 flex items-center justify-center font-bold text-lg rounded-sm transition-all hover:bg-primary/10" href="#nosotros">
+                        Conócenos
+                    </a>
+</div>
+</div>
+<div class="md:w-1/2 relative">
+<div class="absolute inset-0 bg-primary/20 rounded-xl blur-3xl scale-90"></div>
+<img alt="High Performance PC" class="relative z-10 w-full h-auto rounded-xl border border-outline-variant shadow-2xl transform md:rotate-2 hover:rotate-0 transition-transform duration-700" data-alt="A futuristic, high-performance custom gaming PC with glowing RGB lighting in purple and orange tones, featuring liquid cooling tubes and sophisticated internal components. The hardware is showcased in a dark, atmospheric tech studio with moody neon highlights. The composition is sleek, modern, and high-tech, emphasizing precision engineering and powerful hardware capability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5I9UZuM-nvUlfxL0Carzx_CPqmVnDcLOe78HpDMXYYK5DOMRwPqkRvmF3bmlrUg_LarJjkCtf5xO6yD9wnr_4jf7JDAPOOAJx5qqFbGBCXqjGTKEWDr4y76tajKPi0q0zi8I9kk_Lia4_8ktCm5vojoE8HeGO94g6gmFeTx0fs27k5hy4gGyQeS8udFeQUs793TtRrK3Rl83j2SwawfcZfePsBYZnwQIQdB98agar23v_OTDbtEhjV3WJsdTJ3SL2naMFfLih"/>
+</div>
+</div>
+</section>
+<!-- Brands Section -->
+<section class="py-20 bg-surface-container-lowest" id="marcas">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex items-center justify-between mb-12">
+<h2 class="font-h2-mobile text-h2-mobile md:font-h2 md:text-h2 text-white">Nuestras Marcas</h2>
+<div class="h-1 flex-1 bg-outline-variant ml-8 hidden md:block opacity-20"></div>
+</div>
+<div class="flex overflow-x-auto md:grid md:grid-cols-4 lg:grid-cols-6 gap-gutter custom-scrollbar pb-6 md:pb-0 items-center justify-center">
+<!-- Brands Logos placeholders -->
+<div class="min-w-[120px] flex justify-center">
+<img alt="ASUS" class="brand-logo-grayscale h-12 object-contain" data-alt="Official ASUS logo in a sleek monochrome vector style, centered on a deep slate background for high-tech retail branding. Professional and clean aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA9begBlGlcw8hmmafLra2XHpIuiPALpCXaCAblKUBWbcWJdbybxR9-WWubMN9p2z9hyfncpM0QmWoMXq7ucxQOpL-6cLD7TzI0dV3rKrhDFDMoMkVp1shP0vq6Iw9-IxYi-dSeDbe2Gwc3x9W3AtKd4l5RgwKI2C_QTY6xymdvZO1JourpTYm_QJcbF32KDi4FbjloYMfqKWPxLr-zJOyaGi5TOsYWu6L-W5r-cv93VVWVM9v9bUjjOJwoVwz3uvPw96H997H"/>
+</div>
+<div class="min-w-[120px] flex justify-center">
+<img alt="Razer" class="brand-logo-grayscale h-12 object-contain" data-alt="Official Razer logo featuring the triple-headed snake emblem in high contrast monochrome, optimized for a cyberpunk tech store layout. Professional and clean aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2ciWz-g-ZCjWuFc3lu5g5XRxz16gzVJFPpJWqHdCvlUAoR5tueSp8yXMogzsbO7zlet-wG0BKBfJtdGRuH_XiNh87fmTPQppWtShV3HaK7fxpassMaq7andLWqiYsk9usOc-QlrOr17tuENBr2BE0Nl2SYlxMFgQL7nKj2l7hyPNLwyeLWCz8symLdhJsFzACRD5Mdsp_h3Nr-S3KMaZlttMxhgYOMikC7Qdnx2odb5xiBuCxFSjoB2uUqd07rT3o3Ytf_FBT"/>
+</div>
+<div class="min-w-[120px] flex justify-center">
+<img alt="MSI" class="brand-logo-grayscale h-12 object-contain" data-alt="Official MSI gaming dragon logo in a clean monochrome professional style, positioned for a tech hardware website carousel. Minimalist high-tech feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1py_It4pQoBWHygaeWzq51Xhdt_JXC0Z_8KvyWhv__l9Cvglv7dXZ3ToIU0dXK3BIeu2gFJmq9Q11M_vSDe2EoGqY65G58eiiv-L_NLTZRZdXGcEvsu5vuT6UQaGNtL4_xsJAoThbj2wxGrhNIk-mOkePYNTa6IToEdU3dopMW1uP04Wn7pCWF0rXRA1lnYuJ20DuY6Z79yZBZZiapLRrnypPmydjFZObkG9MYIhqHwxYQx77gMTHsAw5U1QESDxlEzjyMeo8"/>
+</div>
+<div class="min-w-[120px] flex justify-center">
+<img alt="Apple" class="brand-logo-grayscale h-12 object-contain" data-alt="Minimalist Apple Inc logo in a premium white/slate monochrome version for a modern electronic retail interface. Clean, corporate, and high-end." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAroijzl473veEc9TcT4LIW9KNpiVU53IDBIc3GYQ1YHMUr6LmPdsfmTSMlVGjO8QapOW248SVxGfBv2bsim0eR4Pk1rLUFheROOQqJLD2EQpAKOBGCt45ACwciguH9iHA0dHySlDxXwNJY-ZePlzOndyPvpJQuvNWRePPlNgfreHXzwRMQmtoAvyfl14GhYTXnG3x8e50k5fOXEI-sK_t_CkqlXXzHJzZivkSXfNb3NBMCpbhm7E8DN4OC3QMwdeUHADqm-ZAm"/>
+</div>
+<div class="min-w-[120px] flex justify-center">
+<img alt="Samsung" class="brand-logo-grayscale h-12 object-contain" data-alt="Modern Samsung typography logo in a monochrome professional tech retail style. High visibility and clean corporate aesthetic for a dark-mode website." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrSxk7M90q0ePMAc5N5CI477mIp7ochwITBn-5s_IYL3EleNUVEC1n71xzBh9LBouBBLf2tF8okBumJk6tUInjJkg1vIKhV3yFOC2r9_m1X2VppKb-snavfOCdoccBh7bD8Lycl-uJwu6uAnPdg0LHqnXAv8ML0YhOP7I9bPb_lj5eCq0fr8zLqaYvh5cldXEhPVS0PGvAV0lLrydNRs34eZsZP7dgFdJwi-tlsnBAxIZfrRbNZvrfoPfcwTvvbk6UuJGSIWtD"/>
+</div>
+<div class="min-w-[120px] flex justify-center">
+<img alt="Logitech" class="brand-logo-grayscale h-12 object-contain" data-alt="Logitech G gaming logo in a minimalist monochrome style for premium hardware catalog. Sharp, modern tech branding aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzgz0Bs6uuTWEzdI2AuRJoy85REJKmJfYGjaIeGWnUeKdoaP5OM5ibsQpeRV2tXA0ja6oft4hJCDJaMiYHnWuWsRmKC5IiikQ4hy4wuqWz3VmYJgyN9cuNSyqvwL5bcuPFg_e81roM2I44aJ3kN7jX2hmrcTflAjnCRWlKTKzL36b5k3ZziZpryieJ2knU_9SppLQGpDdUZk3_9AzOnKut9a69rWzPqfw-BCQNBhR6m6JXow5kr59jnLsIYFROqyLTPDQaGA6A"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Catalog Section -->
+<section class="py-24" id="catalogo">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-h1-mobile text-h1-mobile md:font-h1 md:text-h1 text-white mb-4">Productos Populares</h2>
+<p class="text-text-muted max-w-2xl mx-auto">Selección exclusiva de hardware de alto rendimiento para potenciar tu productividad y experiencia de juego.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface rounded-lg overflow-hidden border border-outline-variant hover:border-primary transition-all duration-300 flex flex-col group shadow-lg">
+<div class="relative overflow-hidden aspect-video">
+<img alt="Laptop Gaming Pro" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A premium gaming laptop with a backlit RGB keyboard and a vibrant high-resolution screen showing futuristic graphics. The laptop is set on a dark slate surface with subtle purple ambient light reflecting off its metallic chassis. Minimalist and sleek design for high-performance computing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAee_eKSXAhGgSqZZn8g-Mh8BRU_qubmZ-IDHXWhZIoVLf5ZCurXXEA42p9qaujrq6G_g8yXqVqPSFUdRGDxacA9cb2HPOjvEMsq4CMroHlwpRvP71wGNdxVEB9p_wA-pN8X2aKC71NIxxLOH2pLz3IxfH8PXl8-Cy4zZGKj0F-FYaaFojkCq5s3v9QKwyoXuJ3a6eJRuL_Qg41b3Es2PjR9i9onfBlCeFSb7R2zHJCCG-1pCZzo0ppcQu9U59eqhwzAzbSjYmL"/>
+<div class="absolute top-2 right-2 bg-fox-orange text-white text-xs font-bold px-2 py-1 rounded-sm">NUEVO</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="font-h2-mobile text-h2-mobile text-white mb-2">Laptop Gaming Pro</h3>
+<p class="text-text-muted text-sm mb-4 line-clamp-2">RTX 4070, 32GB RAM, i9 Processor. Potencia extrema en movimiento.</p>
+<div class="mt-auto flex items-center justify-between mb-6">
+<span class="text-secondary font-bold text-2xl">$1,299</span>
+</div>
+<button class="w-full bg-fox-orange text-white py-3 rounded-sm font-bold orange-glow transition-all hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+                            Comprar
+                        </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface rounded-lg overflow-hidden border border-outline-variant hover:border-primary transition-all duration-300 flex flex-col group shadow-lg">
+<div class="relative overflow-hidden aspect-video">
+<img alt="Mouse Mecánico RGB" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="High-precision wireless gaming mouse with vibrant RGB lighting accents in a neon blue and purple color scheme. The mouse has a honeycomb shell design for lightweight movement. Captured in a professional studio setting with dark, moody lighting and sharp focus on industrial details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqAxDy9TzTEf213gq8jjbaY643y_v0ey5CYNFjR2QrFZ7BquNglP_SsTSAv-0nzQuJY7PhdYUiGL9O7bGJ2W-eu4GX8nMblgxZptlypksoXL-QF8xCXe_nsSFUPb2l1AHSPm20qnBXcg2av4UQZvf34MXHYc_SYdRjQSBgA8U4TaZR4O0ysrpcfdCstrxsJpZajr5iikeDQJj09hZqYGJFLvoEnK0c9lDpqIiuBUlU0kcTwbi_Arh_LMsMxQHxVRRmb07Gqwz3"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="font-h2-mobile text-h2-mobile text-white mb-2">Mouse Mecánico RGB</h3>
+<p class="text-text-muted text-sm mb-4 line-clamp-2">26,000 DPI, interruptores ópticos y diseño ultra ligero.</p>
+<div class="mt-auto flex items-center justify-between mb-6">
+<span class="text-secondary font-bold text-2xl">$89</span>
+</div>
+<button class="w-full bg-fox-orange text-white py-3 rounded-sm font-bold orange-glow transition-all hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+                            Comprar
+                        </button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface rounded-lg overflow-hidden border border-outline-variant hover:border-primary transition-all duration-300 flex flex-col group shadow-lg">
+<div class="relative overflow-hidden aspect-video">
+<img alt="Teclado Mecánico Custom" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A custom mechanical 60% keyboard with aesthetic keycaps in a pastel purple and dark gray theme. The keyboard is placed on a felt desk mat with a minimal workspace aesthetic. Soft warm lighting highlights the textured keys and the coiled artisan cable." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBISRS0_vbiozCSZEDRMRHgm9VdIqhizK1VBn4d8YxILPphRBhe_CbhktDLReIj_i6n0Hp0eqV70Sm9vKFk2PJHTtU8HLd3YefR4Z5AEP9zYt0b4Egfmi1hlVQcJ8Nand44RycwY59Sm4ZXtYZZlKlmILHTc1kUdJ7AHMMIUYz9VWevLB8Q-k1fqENQ4qZYGjes_o2FbKwiXZcAVDYrnTTJtOUJFBYTTgy5zE-Uu2XGFo_DhBV5nhFBgBpfZu-9Ysfz2gqLTx7f"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="font-h2-mobile text-h2-mobile text-white mb-2">Teclado Custom</h3>
+<p class="text-text-muted text-sm mb-4 line-clamp-2">Switches lubricados, hot-swappable y construcción de aluminio.</p>
+<div class="mt-auto flex items-center justify-between mb-6">
+<span class="text-secondary font-bold text-2xl">$145</span>
+</div>
+<button class="w-full bg-fox-orange text-white py-3 rounded-sm font-bold orange-glow transition-all hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+                            Comprar
+                        </button>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface rounded-lg overflow-hidden border border-outline-variant hover:border-primary transition-all duration-300 flex flex-col group shadow-lg">
+<div class="relative overflow-hidden aspect-video">
+<img alt="Monitor 4K 144Hz" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="An ultra-wide 4K gaming monitor displaying an immersive cinematic mountain landscape. The monitor has thin bezels and stands on a sturdy metal mount. Ambient orange lighting from the back of the screen creates a soft glow against a dark slate wall. Professional tech enthusiast setup." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA96CxU88_sUZUq7DXJAw0VOL4vHCYfZwU5O_MAUgwT0LrvaCfUhZcU8MAe1Vdbvg7JXGT7d_Y-WzY40uAbO6_mMHeo4A-SvqgMgL7OWnnkcBRgcXFTSAK7_Z41mUWtD1yVRXPZGvLvuKCjmbR8RMfREtkvm_J6KjJaNar6AI5sEmb2rXywckChnYcU1IBVXkUWPYtOUTJjkihsrxgT2PHaG956RyhyyxB3HbmkZjJO83_dvMfj_VRZu2RlzSrhXE66kbr-0vux"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="font-h2-mobile text-h2-mobile text-white mb-2">Monitor 4K 144Hz</h3>
+<p class="text-text-muted text-sm mb-4 line-clamp-2">Panel IPS, 1ms de respuesta y HDR600 para colores reales.</p>
+<div class="mt-auto flex items-center justify-between mb-6">
+<span class="text-secondary font-bold text-2xl">$450</span>
+</div>
+<button class="w-full bg-fox-orange text-white py-3 rounded-sm font-bold orange-glow transition-all hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+                            Comprar
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Us (Bento-ish Layout) -->
+<section class="py-24 bg-surface-container-low" id="nosotros">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-h1-mobile text-h1-mobile md:font-h1 md:text-h1 text-white mb-4">¿Por qué TecnoFox?</h2>
+<div class="w-24 h-1 bg-fox-orange mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-8 bg-surface rounded-lg border-l-4 border-primary hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined text-primary text-5xl mb-6" style="font-variation-settings: 'FILL' 0;">verified_user</span>
+<h3 class="font-h2 text-xl text-white mb-4">Garantía Oficial</h3>
+<p class="text-text-muted">Todos nuestros productos cuentan con respaldo directo de fábrica y garantía local extendida para tu tranquilidad.</p>
+</div>
+<div class="p-8 bg-surface rounded-lg border-l-4 border-fox-orange hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined text-fox-orange text-5xl mb-6" style="font-variation-settings: 'FILL' 0;">construction</span>
+<h3 class="font-h2 text-xl text-white mb-4">Soporte Especializado</h3>
+<p class="text-text-muted">Nuestro equipo de expertos te asesorará para encontrar el equipo perfecto según tus necesidades de rendimiento.</p>
+</div>
+<div class="p-8 bg-surface rounded-lg border-l-4 border-secondary hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined text-secondary text-5xl mb-6" style="font-variation-settings: 'FILL' 0;">local_shipping</span>
+<h3 class="font-h2 text-xl text-white mb-4">Envíos Seguros</h3>
+<p class="text-text-muted">Logística premium con seguimiento en tiempo real y embalaje ultra-reforzado para que tu hardware llegue impecable.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 relative overflow-hidden" id="contacto">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-hero-mobile text-hero-mobile md:font-h1 md:text-h1 text-white mb-8">Contáctanos</h2>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<div class="p-3 bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<div>
+<h4 class="text-white font-bold mb-1">Visítanos</h4>
+<p class="text-text-muted text-body-lg">Av. Central 123, Distrito Tecnológico, Ciudad de México</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-3 bg-fox-orange/10 rounded-lg">
+<span class="material-symbols-outlined text-fox-orange">phone_iphone</span>
+</div>
+<div>
+<h4 class="text-white font-bold mb-1">Llámanos</h4>
+<p class="text-text-muted text-body-lg">+52 (55) 1234 5678</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-3 bg-secondary/10 rounded-lg">
+<span class="material-symbols-outlined text-secondary">mail</span>
+</div>
+<div>
+<h4 class="text-white font-bold mb-1">Email</h4>
+<p class="text-text-muted text-body-lg">hola@tecnofox.tech</p>
+</div>
+</div>
+</div>
+<div class="mt-12 flex gap-6">
+<a class="w-12 h-12 flex items-center justify-center border border-outline-variant rounded-full text-on-surface hover:bg-fox-orange hover:border-fox-orange transition-all duration-300" href="#">
+<img alt="Instagram" class="w-6 h-6 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJu_izetg6JaUDtSEsArhnxSTIzabifBc_p-qRHLbhSVWnvGxex3hIk3iOVtG_P6r2TdD_lEfPr4NVwwgS95Wd6poM0rmUpg3vloIknxmwfFNJdye-QP2qEYROXdPQ8RIu8HobRrerEi93_dDYCk1OiFKIiA6vZ3Eh6AGks2CdOt8ADz1b0n8PtBH8Jw2mS0a4v0Zz_7pjSWMWkn6ZWmHs2ldLynPn7lj7sMvs9s3d52vf_6-Vuu00mkEtfBJCOHmvOjMeudfG"/>
+</a>
+<a class="w-12 h-12 flex items-center justify-center border border-outline-variant rounded-full text-on-surface hover:bg-fox-orange hover:border-fox-orange transition-all duration-300" href="#">
+<img alt="TikTok" class="w-6 h-6 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMgjZMQmm6r9xwi8f0HjSKfCIGe-S3m2poKM9HjOADxSJBZjYlpwXVNQcplR_BUFTOqe12C0WaMnDWJeqkt_PD-4wjAQOB2wcx-iFkEeeSwR2p-JAR2sAFs_80l4kb6uZkgsi8Ga4zu88UXOIv2RzCDsRW47dVtjsxlzknZTTo0Zc8iuhGzWB8ACoQnx1da90gMuBBJh-HKeYISnUovxePUQIXCW8VGTT4AZ1j4R15vTY6mhEw_xZVPwkSq70YLbH8lNRnXz9p"/>
+</a>
+</div>
+</div>
+<div class="bg-surface rounded-xl p-8 border border-outline-variant relative">
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl"></div>
+<h3 class="text-2xl font-bold text-white mb-6">¿Listo para subir de nivel?</h3>
+<p class="text-text-muted mb-8">Inicia una conversación directa con nuestros especialistas en ventas para cotizaciones personalizadas o consultas técnicas.</p>
+<a class="w-full bg-[#25D366] text-white py-6 rounded-sm font-bold text-xl flex items-center justify-center gap-4 transition-all hover:scale-105 hover:brightness-110 active:scale-95 shadow-xl" href="https://wa.me/">
+<img alt="WhatsApp Icon" class="w-8 h-8 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4zxnEEorsZa84Vsb8Tta18_xSi0v5fgmLefPNDqQu26R3UTzzkBf3xZ4lokeb3CTTnq-3MjFfZphC7WT3REjB9NOk_n3MG5g0snGu6Ba7exvugL0YVKUUqaBnhTuLUdRGvMXWxY9zcZ9s7Y_Dxl2F6CbY48n7TqFpHUMASyFC1_wojyTGVpo7RavETqgLigpUziFymeUoP4ARQkPfj-dQ6vRtXA5-l0-rqF8S40y1RTjkf1-vhLazqqjrDQdkd__jZQRRC5Qr"/>
+                    Escríbenos por WhatsApp
+                </a>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant py-16">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-12">
+<div>
+<a class="flex items-center gap-2 mb-6" href="#">
+<img alt="Logo" class="h-10" src="https://lh3.googleusercontent.com/aida/AP1WRLtIUAy7clnerQCkZ1NXkGMNTnPz9XclrusiIR2H-8QtMpqnWWAQ__onyZFpezMUvn6Eana3m0EfDYuZZ_ifSJZhFqlDFIWZxmR-a1dBFekbGkCM32SI6oM6pIRVKg6UmhD4fOez3s8sLYBKBqbN2xEwfCQsXmNtyUoyEjZxcT48bjNyx7dnrs8wUtVK-0_QDKsp_R5TDop2Qfpn_AXXP2XR2_D8HgmPVHQv4wwTcBNotihEQme8vG8"/>
+<span class="text-h2 font-bold text-primary">TecnoFox</span>
+</a>
+<p class="text-text-muted font-body-sm text-body-sm max-w-xs">
+                    Líderes en importación de hardware de alto rendimiento. Elevando el estándar del gaming y el trabajo profesional.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<h5 class="text-white font-bold uppercase text-xs tracking-widest">Navegación</h5>
+<a class="text-text-muted hover:text-on-surface transition-colors font-body-sm" href="#inicio">Inicio</a>
+<a class="text-text-muted hover:text-on-surface transition-colors font-body-sm" href="#marcas">Marcas</a>
+<a class="text-text-muted hover:text-on-surface transition-colors font-body-sm" href="#catalogo">Catálogo</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-white font-bold uppercase text-xs tracking-widest">Empresa</h5>
+<a class="text-text-muted hover:text-on-surface transition-colors font-body-sm" href="#nosotros">Nosotros</a>
+<a class="text-text-muted hover:text-on-surface transition-colors font-body-sm" href="#contacto">Contacto</a>
+<a class="text-text-muted hover:text-on-surface transition-colors font-body-sm" href="#">Términos</a>
+</div>
+</div>
+<div class="flex flex-col items-start md:items-end justify-center">
+<p class="text-text-muted font-body-sm text-body-sm mb-2 text-right">© 2024 TecnoFox. High-Performance Tech Retail.</p>
+<div class="flex gap-4">
+<div class="w-8 h-8 bg-surface border border-outline-variant rounded-sm flex items-center justify-center text-[10px] text-text-muted">VISA</div>
+<div class="w-8 h-8 bg-surface border border-outline-variant rounded-sm flex items-center justify-center text-[10px] text-text-muted">MC</div>
+<div class="w-8 h-8 bg-surface border border-outline-variant rounded-sm flex items-center justify-center text-[10px] text-text-muted">AMEX</div>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+            document.body.classList.toggle('overflow-hidden');
+        }
+
+        // Scroll highlight logic for navigation
+        window.addEventListener('scroll', () => {
+            const sections = ['inicio', 'marcas', 'catalogo', 'nosotros', 'contacto'];
+            let current = '';
+
+            sections.forEach(section => {
+                const element = document.getElementById(section);
+                if (element) {
+                    const sectionTop = element.offsetTop;
+                    if (pageYOffset >= sectionTop - 100) {
+                        current = section;
+                    }
+                }
+            });
+
+            document.querySelectorAll('.md\\:flex a').forEach(a => {
+                a.classList.remove('text-secondary', 'border-b-2', 'border-secondary', 'pb-1');
+                a.classList.add('text-on-surface-variant');
+                if (a.getAttribute('href').substring(1) === current) {
+                    a.classList.add('text-secondary', 'border-b-2', 'border-secondary', 'pb-1');
+                    a.classList.remove('text-on-surface-variant');
+                }
+            });
+        });
+    </script>
+</body></html>
